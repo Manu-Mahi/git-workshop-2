@@ -4,6 +4,6 @@ More playing around with git!
 I am in Cambridge
 
 Classes:
-Data Structure & Algorithms
-Unix 
+Data Structure & Algorithms,
+Unix, 
 Stats & Probability
