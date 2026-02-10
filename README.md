@@ -6,3 +6,4 @@ I am in Cambridge
 Classes:
 Data Structure & Algorithms
 Unix 
+Stats & Probability
