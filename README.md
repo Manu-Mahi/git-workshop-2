@@ -4,5 +4,6 @@ More playing around with git!
 I am in Cambridge
 
 Classes:
-Fourier Analysis
-Statistical Data Analysis
+Data Structure & Algorithms,
+Unix, 
+Stats & Probability
